@@ -1,0 +1,18 @@
+[
+  {
+    "name": "CyberBook X1 Pro",
+    "sku": "CBX1-PRO",
+    "price": 1299.0,
+    "currency": "USD",
+    "stock": 42,
+    "description": "Flagship 14-inch ultrabook with on-device AI acceleration and multi-tool orchestration demos."
+  },
+  {
+    "name": "NeuroPad Lite",
+    "sku": "NPL-8",
+    "price": 499.0,
+    "currency": "USD",
+    "stock": 120,
+    "description": "Entry-level productivity tablet with stylus support and offline summarisation tools."
+  }
+]
