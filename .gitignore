@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Docker volumes and data
+milvus_data/
+etcd_data/
+minio_data/
+
+# Docker Compose override files
+docker-compose.override.yml
+
+# Milvus configuration overrides (if using custom configs)
+milvus.yaml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
