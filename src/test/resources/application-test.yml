@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: rag-backend-test
+  
+  # Disable auto-configuration that requires external dependencies
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.ai.autoconfigure.vectorstore.MilvusVectorStoreAutoConfiguration
+      - org.springframework.ai.autoconfigure.openai.OpenAiAutoConfiguration
+
+rag:
+  document:
+    enabled: false
+  pdf:
+    enabled: false
+
+logging:
+  level:
+    com.example.ragbackend: INFO
